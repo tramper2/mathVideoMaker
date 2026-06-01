@@ -1,0 +1,20 @@
+- [x] 루트 README.md 번역
+- [x] SKILL.md 번역
+- [x] 참고 자료 (References) 번역
+  - [x] references/interactive-web-guide.md
+  - [x] references/manim-cookbook.md
+  - [x] references/manim-guide.md
+  - [x] references/pedagogy-and-storyboard.md
+- [x] 스크립트 (Scripts) 번역
+  - [x] scripts/check_env.py
+  - [x] scripts/check_text.py
+  - [x] scripts/check_web.py
+  - [x] scripts/render.sh
+  - [x] scripts/setup_manim.sh
+- [x] 템플릿 (Templates) 번역
+  - [x] templates/example_pythagoras_proof.py
+  - [x] templates/interactive_template.html
+  - [x] templates/mathviz.py
+  - [x] templates/scene_template.py
+  - [x] templates/storyboard.md
+- [x] 검증 (Verification)
